@@ -1,0 +1,24 @@
+
+================================================================================
+LIVE HUMANIZER TEST WITH REAL API
+================================================================================
+INPUT TEXT:
+Trees are home to countless species of birds, insects, and mammals. They provide food in the form of fruits, nuts, and leaves, and shelter through their branches and trunks. Forest ecosystems are intricate webs of life, with trees at the center. Without them, biodiversity would collapse, leading to the extinction of many species.
+================================================================================
+
+[Running i.py (Standard Humanizer) ...]
+OUTPUT (i.py):
+Trees are home to countless species of birds, insects, and mammals. They provide food in the form of fruits, nuts, and leaves, and shelter through their branches and trunks. Forest ecosystems are intricate webs of life, with trees at the center. Without them, biodiversity would collapse, leading to the extinction of many species.
+
+[Running p.py (Advanced Humanizer) ...]
+OUTPUT (p.py):
+Here's the thing about trees: they're not just standing around looking pretty. They're absolute hubs of activity, buzzing with life. Think about it ? birds nest in their branches, insects burrow into their bark, and all sorts of mammals find refuge in their shade or snack on their bounty. Fruits, nuts, leaves? it?s a whole grocery store up there.
+
+And the shelter they offer? That?s no small potatoes either. Their sturdy trunks and sprawling limbs are practically apartment buildings for countless creatures. Honestly, these forest ecosystems are these incredibly complex networks, and trees? They're the undisputed VIPs.
+
+Take them out of the equation, and the whole delicate balance just crumbles. We're talking a total biodiversity freefall, a cascade of extinctions. It's a stark reminder of how vital these giants really are.
+
+================================================================================
+Test Completed
+================================================================================
+
